@@ -1,40 +1,117 @@
-<h2> Hey there! I'm Aditya Sureka <img src="https://github.com/souvikguria98/souvikguria98/blob/master/Hi.gif" width="25"></h2>
-<img align="right" alt="GIF" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" width="500"/>
+![Full Stack Development](https://github.com/Aditya-Sureka/Aditya-Sureka/blob/main/banner.png)
 
-<h3> 👨🏻‍💻 About Me </h3>
+# 👋 Hello, I'm Aditya Sureka 
+## Full Stack Developer
 
-- 🔭 &nbsp; I’m currently learning DevOps
-- 🤔 &nbsp; Exploring new technologies and developing software solutions and quick hacks.
-- 🎓 &nbsp; Studying Computer Science, computer programming, and Mathematics.
-- 💼 &nbsp; Full Stack Developer.
-- 🌱 &nbsp; Enthusiast in Artificial Intelligence.
-- ✍️ &nbsp; Watching Cricket and Tech Podcast along with designing quick MVPs.
-- ☕ &nbsp; I believe, a perfect cup of coffee can be the ultimate solution for any stress. 
+* 🎓 **Final-year Computer Engineering Student @ VCET, Vasai**..
+* 💡 **Passionate about building Full-Stack and AI-powered solutions** that create real-world impact.
+* 💻 **Experienced in developing and deploying projects** with MERN Stack & Cloud platforms.
+* ☁️ **Currently exploring DevOps practices** with platforms like AWS to design scalable infrastructures and implement CI/CD pipelines.
 
-<h3>🛠 Tech Stack</h3>
-
-- 💻 &nbsp; React | NodeJs | Java | ExpressJs  
-- 🌐 &nbsp; JavaScript | Tailwind | HTML | CSS | TypeScript | NextJs 
-- 🛢 &nbsp; MySQL | Firebase | MongoDb
-- 🔧 &nbsp; Docker | PostMan | Visual Studio code | Github | Git
-- 🖥 &nbsp; Redux | npm | Bootstrap | Open Source
-
-<br>
-
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=Aditya-Sureka&include_all_commits=true&count_private=true&show_icons=true&line_height=20&title_color=7A7ADB&icon_color=2234AE&text_color=D3D3D3&bg_color=0,000000,130F40" alt="Aditya-Sureka's Github Stats">
-
-</br>
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Aditya-Sureka&layout=compact&text_color=daf7dc&bg_color=151515)](https://github.com/Aditya-Sureka/github-readme-stats)
+✍️ I am Passionate about sharing knowledge through X.
 
 
-<h3> 🤝🏻 Connect with Me </h3>
+## My Resume
+[Resume](https://github.com/Aditya-Sureka/Resume/blob/main/Adityas%20Resume%20update.pdf)
+
+
+
+
+
+
+## My Tech Stack
+
+#### Programming Languages 
+![C](https://skillicons.dev/icons?i=c)
+![C++](https://skillicons.dev/icons?i=cpp)
+![Java](https://skillicons.dev/icons?i=java)
+![JavaScript](https://skillicons.dev/icons?i=js)
+
+#### Frontend and Backend
+![JavaScript](https://skillicons.dev/icons?i=js)
+![TypeScript](https://skillicons.dev/icons?i=ts)
+![React](https://skillicons.dev/icons?i=react)
+![Next.js](https://skillicons.dev/icons?i=nextjs)
+![Redux](https://skillicons.dev/icons?i=redux)
+![Tailwind](https://skillicons.dev/icons?i=tailwind)
+![Material UI](https://skillicons.dev/icons?i=materialui)
+![Figma](https://skillicons.dev/icons?i=figma)
+
+
+
+![NodeJS](https://skillicons.dev/icons?i=nodejs)
+![ExpressJs](https://skillicons.dev/icons?i=express)
+![GraphQL](https://skillicons.dev/icons?i=graphql)
+![Nginx](https://skillicons.dev/icons?i=nginx)
+![PostgreSQL](https://skillicons.dev/icons?i=postgresql)
+![MongoDB](https://skillicons.dev/icons?i=mongodb)
+![Redis](https://skillicons.dev/icons?i=redis)
+![Supabase](https://skillicons.dev/icons?i=supabase)
+![Firebase](https://skillicons.dev/icons?i=firebase)
+![php](https://skillicons.dev/icons?i=php)
+
+
+
+#### DevOps
+![Linux](https://skillicons.dev/icons?i=linux)
+![AWS](https://skillicons.dev/icons?i=aws)
+![Git](https://skillicons.dev/icons?i=git)
+![GitHub](https://skillicons.dev/icons?i=github)
+![Docker](https://skillicons.dev/icons?i=docker)
+![Bash](https://skillicons.dev/icons?i=bash)
+![Postman](https://skillicons.dev/icons?i=postman)
+![Cloudflare](https://skillicons.dev/icons?i=cloudflare)
+![Github Actions](https://skillicons.dev/icons?i=githubactions)
+
+### AI/ML
+![Python](https://skillicons.dev/icons?i=python)
+![Django](https://skillicons.dev/icons?i=django)
+![Flask](https://skillicons.dev/icons?i=flask)
+![FastAPI](https://skillicons.dev/icons?i=fastapi)
+![Tenserflow](https://skillicons.dev/icons?i=tensorflow)
+
+### Profile Views
+![Profile Views](https://komarev.com/ghpvc/?username=Aditya-Sureka&color=000000&style=flat-square&label=Profile+Views&animation=true)
+
+## GitHub Analytics
 
 <p align="center">
-&nbsp; <a href="https://x.com/AdityaSureka07?t=b6qWRDqX3Ap7GV7kUq9qPw&s=09" target="_blank" rel="noopener noreferrer"><img src="https://up.yimg.com/ib/th/id/OIP.PmtJAgpGPCx8YvsR4isengHaHa?pid=Api&rs=1&c=1&qlt=95&w=121&h=121" width="50" /></a>  
-&nbsp; <a href="https://www.instagram.com/aditya_sureka18?igsh=azJlb3B1ZWN1cTI5" target="_blank" rel="noopener noreferrer"><img src="https://www.pagetraffic.com/blog/wp-content/uploads/2022/06/new-instagram-transparent-full-color-logo.png" width="50" /></a>  
-&nbsp; <a href="https://www.linkedin.com/in/aditya-sureka-148aa4256" target="_blank" rel="noopener noreferrer"><img src="https://www.pagetraffic.com/blog/wp-content/uploads/2022/09/linkedin-blue-icon.png" width="50" /></a>
-&nbsp; <a href="mailto:adityasureka7781@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://www.serif.ai/_next/image?url=%2Fgoogle%2Fgmail%2FGoogle_Gmail_Logo_512px.png&w=750&q=75"  width="50" /></a>
+  <a href="https://github.com/Aditya-Sureka">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Aditya-Sureka&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Aditya-Sureka&layout=compact&langs_count=8&theme=dark"/>
+  </a>
 </p>
 
-⭐️ From [Aditya-Sureka](https://github.com/Aditya-Sureka)
+<p align="center">
+  <a href="https://github.com/Aditya-Sureka">
+    <img src="https://github-stats-alpha.vercel.app/api/?username=Aditya-Sureka&cc=000000&tc=FFFFFF&ic=000000&theme=dark&animation=true" alt="Stats" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aditya-Sureka&theme=dark&animation=true" alt="Profile Summary Card" />
+</p>
+
+
+
+
+
+
+## Let's Connect
+<p align="center">
+  <a href="https://www.linkedin.com/in/aditya-sureka-148aa4256">
+    <img height="25" src="https://img.shields.io/badge/LINKEDIN-4CAF50?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:adityasureka7781@gmail.com">
+    <img height="25" src="https://img.shields.io/badge/Gmail-%234CAF50.svg?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/AdityaSureka_07/">
+    <img height="25" src="https://img.shields.io/badge/LEETCODE-4CAF50?style=for-the-badge&logo=leetcode&logoColor=white" />
+  </a>
+  <a href="https://x.com/AdityaSureka07">
+    <img height="25" src="https://img.shields.io/badge/TWITTER-4CAF50?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
+</p>
+
+
+
